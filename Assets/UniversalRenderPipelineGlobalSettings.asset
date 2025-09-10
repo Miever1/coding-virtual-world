@@ -63,7 +63,19 @@ MonoBehaviour:
       - rid: 41965251707535516
       - rid: 41965251707535517
     m_RuntimeSettings:
-      m_List: []
+      m_List:
+      - rid: 41965251707535491
+      - rid: 41965251707535497
+      - rid: 41965251707535498
+      - rid: 41965251707535500
+      - rid: 41965251707535501
+      - rid: 41965251707535502
+      - rid: 41965251707535503
+      - rid: 41965251707535508
+      - rid: 41965251707535509
+      - rid: 41965251707535513
+      - rid: 41965251707535514
+      - rid: 41965251707535515
   m_AssetVersion: 8
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
